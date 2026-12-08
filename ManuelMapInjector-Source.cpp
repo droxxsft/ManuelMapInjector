@@ -1202,7 +1202,7 @@ static bool ManualMap(HANDLE hProcess, const char* dllPath)
 
 int main(int argc, char** argv)
 {
-    const char* targetProcessName = "target_process_name.exe";
+    const char* targetProcessName = "target_process.exe";
     const char* dllName = "dll_name.dll";
 
     if (argc > 1 && argv[1][0] != 0)
